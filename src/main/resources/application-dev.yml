@@ -30,10 +30,10 @@ hmpps:
     localstackUrl: ${HMPPS_SQS_LOCALSTACK_URL:http://localhost:4566}
     queues:
       domainevents:
-        queueName: prisoner-finance-event-queue
-        dlqName: prisoner-finance-event-dlq
+        queueName: prisoner-finance-holds-event-queue
+        dlqName: prisoner-finance-holds-event-dlq
         subscribeTopicId: domainevents
         subscribeFilter: '{"eventType":[ "prison-offender-events.prisoner.merged"] }'
     topics:
       domainevents:
-        arn: arn:aws:sns:eu-west-2:000000000000:11111111-2222-3333-4444-555555555555
+        arn: arn:aws:sns:eu-west-2:000000000000:11111111-2222-3333-4444-holds
